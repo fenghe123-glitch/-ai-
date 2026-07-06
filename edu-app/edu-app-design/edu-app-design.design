@@ -1,0 +1,329 @@
+{
+  "data": [
+    {
+      "id": "page-login",
+      "title": "登录/注册",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1782791000000,
+      "canvasData": {
+        "x": 0,
+        "y": 0,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/login.html",
+        "interactions": [
+          {
+            "domId": "login-go",
+            "targetPageId": "page-grade-select"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-grade-select",
+      "title": "选择年级",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1782791000000,
+      "canvasData": {
+        "x": 420,
+        "y": 0,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/grade-select.html",
+        "interactions": [
+          {
+            "domId": "grade-confirm",
+            "targetPageId": "page-index"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-index",
+      "title": "首页",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1782791000000,
+      "canvasData": {
+        "x": 840,
+        "y": 0,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/index.html",
+        "interactions": [
+          {
+            "domId": "go-paper-list",
+            "targetPageId": "page-paper-list"
+          },
+          {
+            "domId": "go-ai-search",
+            "targetPageId": "page-ai-search"
+          },
+          {
+            "domId": "go-error-book",
+            "targetPageId": "page-error-book",
+            "hideEdge": true
+          },
+          {
+            "domId": "go-parent",
+            "targetPageId": "page-parent",
+            "hideEdge": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-paper-list",
+      "title": "试卷库",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1782791000000,
+      "canvasData": {
+        "x": 1260,
+        "y": 0,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/paper-list.html",
+        "interactions": [
+          {
+            "domId": "paper-detail-1",
+            "targetPageId": "page-paper-detail"
+          },
+          {
+            "domId": "tab-home",
+            "targetPageId": "page-index",
+            "hideEdge": true
+          },
+          {
+            "domId": "tab-error",
+            "targetPageId": "page-error-book",
+            "hideEdge": true
+          },
+          {
+            "domId": "tab-parent",
+            "targetPageId": "page-parent",
+            "hideEdge": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-paper-detail",
+      "title": "试卷详情",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1782791000000,
+      "canvasData": {
+        "x": 1680,
+        "y": 0,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/paper-detail.html",
+        "interactions": [
+          {
+            "domId": "back-to-list",
+            "targetPageId": "page-paper-list",
+            "hideEdge": true
+          },
+          {
+            "domId": "start-answer",
+            "targetPageId": "page-paper-answer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-paper-answer",
+      "title": "在线作答",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1782791000000,
+      "canvasData": {
+        "x": 2100,
+        "y": 0,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/paper-answer.html",
+        "interactions": [
+          {
+            "domId": "submit-cancel",
+            "targetPageId": "page-paper-answer",
+            "hideEdge": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-ai-search",
+      "title": "AI搜题",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1782791000000,
+      "canvasData": {
+        "x": 1260,
+        "y": 590,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/ai-search.html",
+        "interactions": [
+          {
+            "domId": "back-from-search",
+            "targetPageId": "page-index",
+            "hideEdge": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-ai-analysis",
+      "title": "题目解析",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1782791000000,
+      "canvasData": {
+        "x": 0,
+        "y": 1224,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/ai-analysis.html",
+        "interactions": [
+          {
+            "domId": "back-from-analysis",
+            "targetPageId": "page-error-book",
+            "hideEdge": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-error-book",
+      "title": "错题本",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1782791000000,
+      "canvasData": {
+        "x": 420,
+        "y": 1224,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/error-book.html",
+        "interactions": [
+          {
+            "domId": "tab-home",
+            "targetPageId": "page-index",
+            "hideEdge": true
+          },
+          {
+            "domId": "tab-paper",
+            "targetPageId": "page-paper-list",
+            "hideEdge": true
+          },
+          {
+            "domId": "tab-parent",
+            "targetPageId": "page-parent",
+            "hideEdge": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-parent",
+      "title": "家长中心",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1782791000000,
+      "canvasData": {
+        "x": 840,
+        "y": 1224,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/parent.html",
+        "interactions": [
+          {
+            "domId": "tab-home",
+            "targetPageId": "page-index",
+            "hideEdge": true
+          },
+          {
+            "domId": "tab-paper",
+            "targetPageId": "page-paper-list",
+            "hideEdge": true
+          },
+          {
+            "domId": "tab-error",
+            "targetPageId": "page-error-book",
+            "hideEdge": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-parent-bind",
+      "title": "亲子绑定",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1782791000000,
+      "canvasData": {
+        "x": 1260,
+        "y": 1224,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/parent-bind.html",
+        "interactions": [
+          {
+            "domId": "back-from-bind",
+            "targetPageId": "page-parent",
+            "hideEdge": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "image-001",
+      "title": "登录页插画",
+      "type": "image",
+      "version": 1,
+      "createdAt": 1782791100000,
+      "canvasData": {
+        "x": 0,
+        "y": 2047
+      },
+      "devMetadata": {
+        "imageSrc": "assets/login-illustration.jpg"
+      }
+    },
+    {
+      "id": "image-002",
+      "title": "功能图标插画",
+      "type": "image",
+      "version": 1,
+      "createdAt": 1782791100000,
+      "canvasData": {
+        "x": 420,
+        "y": 2047
+      },
+      "devMetadata": {
+        "imageSrc": "assets/feature-illustration.jpg"
+      }
+    }
+  ],
+  "config": {
+    "autoLayout": true,
+    "deviceType": "mobile",
+    "projectName": "智能真题学习App",
+    "designLibrary": null
+  }
+}

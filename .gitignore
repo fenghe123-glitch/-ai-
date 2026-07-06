@@ -1,0 +1,41 @@
+# 前端依赖
+edu-app/node_modules/
+edu-app/dist/
+edu-app/build/
+edu-app/unpackage/
+edu-app/.hbuilderx/
+edu-app/.cache/
+edu-app/.tmp/
+edu-app/.temp/
+edu-app/*.log
+edu-app/dev-server.*.log
+edu-app/.env
+edu-app/.env.local
+edu-app/.env.*.local
+
+# 后端依赖与数据
+edu-app-backend/node_modules/
+edu-app-backend/data.db
+edu-app-backend/data.db-shm
+edu-app-backend/data.db-wal
+edu-app-backend/db.json
+edu-app-backend/*.log
+edu-app-backend/.env
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 设计稿素材(大体积图片)
+edu-app-design/assets/
+edu-app-design-draft/assets/
+
+# 备份的独立 git 历史
+edu-app/.git-backup/
+edu-app-backend/.git-backup/

@@ -1,0 +1,120 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "登录/注册",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/login/grade-select",
+      "style": {
+        "navigationBarTitleText": "选择年级",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "首页",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/paper/list",
+      "style": {
+        "navigationBarTitleText": "试卷库",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/paper/detail",
+      "style": {
+        "navigationBarTitleText": "试卷详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/paper/answer",
+      "style": {
+        "navigationBarTitleText": "在线作答",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/ai/search",
+      "style": {
+        "navigationBarTitleText": "AI搜题",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/ai/analysis",
+      "style": {
+        "navigationBarTitleText": "题目解析",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/error-book/error-book",
+      "style": {
+        "navigationBarTitleText": "错题本",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/parent/parent",
+      "style": {
+        "navigationBarTitleText": "家长中心",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/parent/bind",
+      "style": {
+        "navigationBarTitleText": "亲子绑定",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/paper/favorites",
+      "style": {
+        "navigationBarTitleText": "我的收藏",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#FFF9F5",
+    "backgroundColor": "#FFF9F5",
+    "rpxCalcMaxDeviceWidth": 960,
+    "rpxCalcBaseDeviceWidth": 375,
+    "rpxCalcIncludeWidth": 750
+  },
+  "tabBar": {
+    "color": "#B8ADA6",
+    "selectedColor": "#FF6B4A",
+    "borderStyle": "black",
+    "backgroundColor": "#FFFFFF",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/paper/list",
+        "text": "试卷"
+      },
+      {
+        "pagePath": "pages/error-book/error-book",
+        "text": "错题"
+      },
+      {
+        "pagePath": "pages/parent/parent",
+        "text": "家长"
+      }
+    ]
+  }
+}

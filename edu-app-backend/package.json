@@ -1,0 +1,18 @@
+{
+  "name": "edu-app-backend",
+  "version": "1.0.0",
+  "description": "上海本地中小学智能真题学习APP 后端服务",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --use-env-proxy src/server.js",
+    "dev": "node --use-env-proxy src/server.js",
+    "seed": "node src/seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "multer": "^1.4.5-lts.2",
+    "undici": "^8.7.0",
+    "uuid": "^11.1.0"
+  }
+}

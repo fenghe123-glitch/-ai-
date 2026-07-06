@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>手机模拟器 - 上海智能真题学习APP</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      padding: 20px;
+    }
+    .header {
+      color: #fff;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .header h1 { font-size: 22px; font-weight: 700; margin-bottom: 6px; }
+    .header p { font-size: 13px; color: rgba(255,255,255,0.6); }
+    .phone-frame {
+      width: 390px;
+      height: 844px;
+      background: #1c1c1e;
+      border-radius: 50px;
+      padding: 14px;
+      box-shadow:
+        0 0 0 3px #2c2c2e,
+        0 25px 80px rgba(0,0,0,0.6),
+        0 0 0 1px rgba(255,255,255,0.05) inset;
+      position: relative;
+    }
+    .phone-notch {
+      position: absolute;
+      top: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 150px;
+      height: 32px;
+      background: #1c1c1e;
+      border-radius: 0 0 20px 20px;
+      z-index: 10;
+    }
+    .phone-screen {
+      width: 100%;
+      height: 100%;
+      background: #fff;
+      border-radius: 40px;
+      overflow: hidden;
+      position: relative;
+    }
+    .phone-screen iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    .phone-buttons {
+      position: absolute;
+      right: -4px;
+      top: 120px;
+      width: 4px;
+      height: 80px;
+      background: #2c2c2e;
+      border-radius: 0 3px 3px 0;
+    }
+    .phone-buttons::after {
+      content: '';
+      position: absolute;
+      top: 100px;
+      left: 0;
+      width: 4px;
+      height: 120px;
+      background: #2c2c2e;
+      border-radius: 0 3px 3px 0;
+    }
+    .controls {
+      margin-top: 20px;
+      display: flex;
+      gap: 12px;
+    }
+    .control-btn {
+      padding: 10px 24px;
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 12px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .control-btn:hover {
+      background: rgba(255,255,255,0.2);
+    }
+    .note {
+      margin-top: 16px;
+      color: rgba(255,255,255,0.4);
+      font-size: 12px;
+      text-align: center;
+      max-width: 400px;
+      line-height: 1.6;
+    }
+    @media (max-width: 440px) {
+      .phone-frame {
+        width: 100%;
+        max-width: 390px;
+        height: 80vh;
+        border-radius: 30px;
+      }
+      .phone-screen { border-radius: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>上海智能真题学习APP</h1>
+    <p>手机模拟器预览</p>
+  </div>
+
+  <div class="phone-frame">
+    <div class="phone-notch"></div>
+    <div class="phone-buttons"></div>
+    <div class="phone-screen">
+      <iframe src="/" id="app-frame" onload="this.style.opacity=1" onerror="document.getElementById('frame-error').style.display='block'"></iframe>
+      <div id="frame-error" style="display:none;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;padding:20px;">
+        <p style="color:#666;margin-bottom:10px;">iframe 加载失败</p>
+        <a href="/" target="_blank" style="color:#2b7efb;">点击直接打开应用</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="control-btn" onclick="document.getElementById('app-frame').src='http://localhost:3000'">刷新页面</button>
+    <button class="control-btn" onclick="window.open('http://localhost:3000','_blank')">全屏打开</button>
+  </div>
+
+  <p class="note">
+    当前为 H5 预览模式，效果与真实 APP 基本一致。<br>
+    部分原生功能（如扫码、拍照）在浏览器中有限制，需在真机/模拟器中测试。
+  </p>
+</body>
+</html>

@@ -1,0 +1,11 @@
+.env
+*.log
+data.db
+data.db-shm
+data.db-wal
+db.json
+node_modules/
+.idea/
+.vscode/
+*.swp
+.DS_Store

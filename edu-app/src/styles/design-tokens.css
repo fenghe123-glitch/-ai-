@@ -1,0 +1,68 @@
+/* ==========================================
+   智能真题学习 App — 全局设计令牌
+   风格：温暖圆润·玩具质感
+   ========================================== */
+:root {
+  /* === 主色：暖珊瑚橙 === */
+  --color-primary: #FF6B4A;
+  --color-primary-light: #FF8A6E;
+  --color-primary-dark: #E5533A;
+  --color-primary-bg: #FFF0EC;
+
+  /* === 辅助色：阳光金 === */
+  --color-accent: #FFBA33;
+  --color-accent-light: #FFD060;
+  --color-accent-dark: #E5A520;
+  --color-accent-bg: #FFF8E8;
+
+  /* === 第三色：薄荷绿 === */
+  --color-tertiary: #4ECDC4;
+  --color-tertiary-light: #72DDD6;
+  --color-tertiary-dark: #3AB5AD;
+  --color-tertiary-bg: #EDFBF9;
+
+  /* === 语义状态色 === */
+  --state-success: #4ECDC4;
+  --state-success-bg: #EDFBF9;
+  --state-warning: #FFBA33;
+  --state-warning-bg: #FFF8E8;
+  --state-error: #FF6B4A;
+  --state-error-bg: #FFF0EC;
+  --state-info: #7C8CF8;
+  --state-info-bg: #EEF0FF;
+
+  /* === 中性色（暖色调） === */
+  --color-bg-page: #FFF9F5;
+  --color-bg-card: #FFFFFF;
+  --color-bg-elevated: #FFFFFF;
+  --color-bg-input: #FFF0EC;
+
+  --color-text-primary: #2D1B12;
+  --color-text-secondary: #7A6B63;
+  --color-text-tertiary: #B8ADA6;
+  --color-text-inverse: #FFFFFF;
+
+  --color-border: rgba(45, 27, 18, 0.06);
+  --color-border-light: rgba(45, 27, 18, 0.03);
+
+  /* === 圆角 === */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* === 阴影 === */
+  --shadow-card: 0 2px 8px rgba(45, 27, 18, 0.04);
+  --shadow-elevated: 0 4px 16px rgba(45, 27, 18, 0.05);
+  --shadow-blob: 0 6px 0 rgba(45, 27, 18, 0.12);
+  --shadow-float: 0 8px 32px rgba(45, 27, 18, 0.08);
+
+  /* === 字体 === */
+  --font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+
+  /* === 过渡 === */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-bounce: 300ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
