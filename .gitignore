@@ -1,6 +1,5 @@
 # 前端依赖
 edu-app/node_modules/
-edu-app/dist/
 edu-app/build/
 edu-app/unpackage/
 edu-app/.hbuilderx/
